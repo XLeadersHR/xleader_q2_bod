@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XLeader Academy — BOD Q2/2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#C22620;--gold:#D4AF37;--dark:#4A4A4A;--lgray:#F2F2F2;--black:#1a1a1a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Aptos Display','Segoe UI',sans-serif;background:#f5f4f1;color:var(--black);font-size:13px}
+@media print{body{background:#fff}@page{size:A4 landscape;margin:15mm}}
+.page{max-width:1200px;margin:0 auto;padding:24px}
+.header{background:var(--red);padding:24px 32px;margin-bottom:20px}
+.header-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.logo-area{display:flex;align-items:center;gap:12px}
+.logo-dot{width:36px;height:36px;background:var(--gold);border-radius:4px;display:flex;align-items:center;justify-content:center}
+.logo-txt{font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;color:#fff;letter-spacing:1px}
+.doc-meta{text-align:right;color:rgba(255,255,255,.7);font-size:11px;line-height:1.7}
+.hdr-h1{font-family:'Oswald',sans-serif;font-size:26px;font-weight:700;color:#fff;letter-spacing:.5px;margin-top:16px}
+.hdr-sub{color:rgba(255,255,255,.8);font-size:12px;margin-top:4px}
+
+/* MAP */
+.map-wrap{background:#fff;border-left:4px solid var(--red);padding:20px 24px;margin-bottom:20px}
+.map-label{font-family:'Oswald',sans-serif;font-size:13px;color:var(--red);font-weight:600;margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px}
+.tier{border-radius:10px;padding:14px 18px;margin-bottom:0}
+.t-top{background:var(--dark);color:#fff}
+.t-mid{background:#FAECE7;border:2px solid var(--red)}
+.t-name{font-family:'Oswald',sans-serif;font-size:16px;font-weight:700}
+.t-lbl{font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;letter-spacing:.5px;opacity:.65;margin-bottom:2px}
+.t-sub{font-size:11px;opacity:.85;margin-top:4px;line-height:1.5}
+
+/* mũi tên X-Learning → X-Community (trỏ LÊN) */
+.arr-up{display:flex;flex-direction:column;align-items:center;padding:6px 0;gap:0}
+.arr-up-tip{width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:10px solid var(--gold)}
+.arr-up-line{width:2px;height:20px;background:var(--gold)}
+.arr-up-lbl{font-size:10px;color:#854F0B;font-style:italic;order:-1;margin-bottom:4px}
+
+/* mũi tên 4 trụ → X-Learning */
+.arr-group{display:flex;justify-content:space-around;padding:6px 20px 2px;gap:4px}
+.arr-single{display:flex;flex-direction:column;align-items:center;flex:1}
+.arr-tip-d{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:7px solid var(--dark)}
+.arr-tip-g{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:7px solid var(--gold)}
+.arr-ln-d{width:1.5px;height:20px;background:var(--dark)}
+.arr-ln-g{width:1.5px;height:20px;background:var(--gold)}
+.arr-grp-lbl{text-align:center;font-size:10px;color:#888;font-style:italic;margin-bottom:6px}
+
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}
+.p{border-radius:8px;padding:12px 14px}
+.p1{background:#FAECE7;border:1.5px solid var(--red)}
+.p2,.p3{background:var(--lgray);border:1px solid #ccc}
+.p4{background:#FAEEDA;border:1.5px solid var(--gold);width:100%}
+.pn{font-size:10px;font-weight:600;margin-bottom:3px}
+.p1 .pn{color:var(--red)} .p4 .pn{color:#854F0B} .p2 .pn,.p3 .pn{color:var(--dark)}
+.pt{font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;margin-bottom:3px}
+.p1 .pt{color:var(--red)} .p4 .pt{color:#633806} .p2 .pt,.p3 .pt{color:var(--dark)}
+.ps{font-size:10px;line-height:1.5;color:#555}
+.pw{font-size:10px;font-weight:600;margin-top:6px;padding-top:5px;border-top:1px solid rgba(0,0,0,.1)}
+.p1 .pw{color:var(--red)} .p4 .pw{color:#854F0B} .p2 .pw,.p3 .pw{color:var(--dark)}
+
+.note{background:#f5f4f1;border-radius:6px;padding:8px 14px;font-size:10px;color:#666;line-height:1.6;border-left:3px solid var(--gold);margin-top:10px}
+
+/* THỦY BOX */
+.cbox{background:#FAECE7;border:2px solid var(--red);border-radius:10px;padding:16px 20px;margin-bottom:20px}
+.cbox-title{font-family:'Oswald',sans-serif;font-size:14px;color:var(--red);font-weight:700;margin-bottom:8px}
+.cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.ci{background:#fff;border-radius:6px;padding:8px 12px;border:.5px solid #F09595}
+.cin{font-size:9px;color:var(--red);font-weight:700;margin-bottom:2px}
+.cit{font-size:11px;line-height:1.4}
+.cid{font-size:10px;color:var(--red);font-weight:600;margin-top:3px}
+
+/* TABLE */
+.sec-title{font-family:'Oswald',sans-serif;font-size:16px;font-weight:700;color:var(--red);margin:0 0 12px;display:flex;align-items:center;gap:8px}
+.sec-title::after{content:'';flex:1;height:1px;background:#ddd}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden}
+thead th{background:var(--red);color:#fff;font-size:11px;font-weight:600;padding:10px;text-align:left}
+th.c{text-align:center}
+tbody tr:nth-child(even){background:var(--lgray)}
+tbody td{padding:9px 10px;font-size:11px;border-bottom:.5px solid #e8e8e8;vertical-align:top;line-height:1.5}
+.sr td{background:var(--dark);color:#fff;font-family:'Oswald',sans-serif;font-size:11px;font-weight:600;padding:7px 10px}
+.sr-r td{background:var(--red)}
+.sr-g td{background:var(--gold);color:#3D2B00}
+.bx{display:inline-block;font-size:9px;padding:2px 7px;border-radius:8px;font-weight:600;white-space:nowrap}
+.br{background:var(--red);color:#fff}
+.bm{background:var(--gold);color:#3D2B00}
+.bd{background:var(--dark);color:#fff}
+.dh{color:#fff;background:var(--red);border-radius:4px;padding:2px 6px;font-weight:600;font-size:10px;white-space:nowrap}
+.ds{color:#7B0000;background:#FAECE7;border-radius:4px;padding:2px 6px;font-weight:600;font-size:10px;white-space:nowrap}
+.dn{color:var(--dark);font-size:10px}
+footer{text-align:center;font-size:10px;color:#aaa;padding:24px 0;border-top:1px solid #ddd;margin-top:32px}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="header">
+  <div class="header-top">
+    <div class="logo-area">
+      <div class="logo-dot"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M10 4v12" stroke="#4A4A4A" stroke-width="2" stroke-linecap="round"/></svg></div>
+      <span class="logo-txt">XLEADER ACADEMY</span>
+    </div>
+    <div class="doc-meta">Tài liệu nội bộ BOD<br>Quý 2/2026 — Tháng 4 đến 6<br>Cập nhật: 04/2026</div>
+  </div>
+  <div class="hdr-h1">Kế hoạch ưu tiên Q2/2026</div>
+  <div class="hdr-sub">Cây nhân quả chiến lược · Phân công BOD · Công việc ưu tiên toàn quý</div>
+</div>
+
+<!-- MAP -->
+<div class="map-wrap">
+  <div class="map-label">Cây nhân quả — Đọc từ dưới lên</div>
+
+  <div class="tier t-top">
+    <div class="t-lbl">Mặt trận — Đích đến</div>
+    <div class="t-name">X-Community — Giỏ hàng XLeader tương lai</div>
+    <div class="t-sub">CEO Talk · Company Tour · AI Events · AI Agents · CEO Stage<br>Được nuôi và kích hoạt khi X-Learning vững chắc</div>
+  </div>
+
+  <!-- Mũi tên X-Learning → X-Community: trỏ LÊN -->
+  <div class="arr-up">
+    <div class="arr-up-lbl">X-Learning tiếp nguồn lực lên</div>
+    <div class="arr-up-tip"></div>
+    <div class="arr-up-line"></div>
+  </div>
+
+  <div class="tier t-mid">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap">
+      <div>
+        <span style="display:inline-block;font-size:10px;background:var(--red);color:#fff;padding:2px 8px;border-radius:10px;font-weight:600;margin-bottom:6px">Hậu phương · Khung thành vững chắc</span>
+        <div class="t-name" style="color:var(--red)">X-Learning — Nền tảng tài chính sống còn</div>
+        <div class="t-sub" style="color:#712B13">Mục tiêu Q2: 10 tỷ · 13 lớp (T4: 4 · T5: 5 · T6: 4) · Fill đủ sĩ số từng khóa<br>DOMINO · Kịch bản Sales · Chính sách Hoa hồng (các X) · Pipeline review hàng tuần</div>
+        <div style="margin-top:6px;font-size:11px;color:var(--red);font-weight:600">Phải về đích → mới có nguồn lực nuôi mọi thứ phía trên</div>
+      </div>
+      <div style="text-align:right;flex-shrink:0">
+        <div style="font-size:10px;color:#A32D2D">Đầu mối</div>
+        <div style="font-family:'Oswald',sans-serif;font-size:15px;color:var(--red);font-weight:700">Yến (COO)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mũi tên 4 trụ → X-Learning (trỏ lên) -->
+  <div class="arr-group">
+    <div class="arr-single"><div class="arr-tip-d"></div><div class="arr-ln-d"></div></div>
+    <div class="arr-single"><div class="arr-tip-d"></div><div class="arr-ln-d"></div></div>
+    <div class="arr-single"><div class="arr-tip-d"></div><div class="arr-ln-d"></div></div>
+    <div class="arr-single"><div class="arr-tip-g"></div><div class="arr-ln-g"></div></div>
+  </div>
+  <div class="arr-grp-lbl">4 trụ cột trợ lực</div>
+
+  <div class="pillars">
+    <div class="p p1">
+      <div class="pn">① Ưu tiên 1</div>
+      <div class="pt">Chính sách nhân viên</div>
+      <div class="ps">Lương · Phúc lợi · Hợp đồng · Ban hành trước 30/4<br>Build team Growth khỏe<br>Build team XMedia cho X-Community</div>
+      <div class="pw">Đầu mối: Vân (HRM)</div>
+    </div>
+    <div class="p p2">
+      <div class="pn">② Ưu tiên 2</div>
+      <div class="pt">Tài chính & Chi phí</div>
+      <div class="ps">P&L · MISA · Pháp nhân<br>Báo cáo định kỳ BOD</div>
+      <div class="pw">Đầu mối: c Hoà (CFO)</div>
+    </div>
+    <div class="p p3">
+      <div class="pn">③ Ưu tiên 3</div>
+      <div class="pt">Chăm sóc năng lượng</div>
+      <div class="ps">XLeader 2.0 · 30 ngày<br>Khai vấn nội tâm · X-Mentor Standard</div>
+      <div class="pw">Đầu mối: c Linh (CHO)</div>
+    </div>
+  </div>
+
+  <div class="p p4">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap">
+      <div>
+        <div class="pn">④ Ưu tiên 4</div>
+        <div class="pt">Tools · Quy trình · Công thức thành công · Giỏ hàng</div>
+        <div class="ps">CRM · Kịch bản Sales · Chính sách Hoa hồng (các X) · AI Tools · M365 · SharePoint<br>X-Mentor Standard (add values) tích hợp vào Giỏ hàng · deadline 30/4</div>
+      </div>
+      <div style="text-align:right;flex-shrink:0">
+        <div style="font-size:10px;color:#854F0B">Đầu mối</div>
+        <div style="font-family:'Oswald',sans-serif;font-size:15px;color:#633806;font-weight:700">Thủy (CEO)</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">Đọc từ dưới lên: 4 Trụ cột trợ lực → X-Learning vững (hậu phương) → X-Learning tiếp nguồn lực lên X-Community (mặt trận). Trụ cột mạnh → Hậu phương vững → Mặt trận mở rộng được.</div>
+</div>
+
+<!-- THỦY -->
+<div class="cbox">
+  <div class="cbox-title">Thủy (CEO) — Định hướng + Bọc lót toàn bộ hệ thống · ~13 giờ tháng 4</div>
+  <div class="cgrid">
+    <div class="ci"><div class="cin">① GIỎ HÀNG</div><div class="cit">Chốt Giỏ hàng: 3 gói SP + giá + combo + narrative X-Mentor</div><div class="cid">30/4</div></div>
+    <div class="ci"><div class="cin">② GÓI CEO</div><div class="cit">Close trực tiếp 3–5 deal Gói CEO Business Grow (~650 triệu/deal)</div><div class="cid">30/4</div></div>
+    <div class="ci"><div class="cin">③ CEO TALK</div><div class="cit">Gọi 5–7 CEO alumni + chốt format 3 người + lịch 5 buổi quay</div><div class="cid">25/4</div></div>
+    <div class="ci"><div class="cin">④ CRM</div><div class="cit">Kickoff CRM thứ 7 → Tuấn Anh triển khai</div><div class="cid">Thứ 7 T4</div></div>
+    <div class="ci"><div class="cin">⑤ HOA HỒNG</div><div class="cit">Chính sách Hoa hồng (các X): lũy tiến 600M / 750M / 900M / 2 tỷ</div><div class="cid">15/4</div></div>
+    <div class="ci"><div class="cin">⑥ BRIEF LINH</div><div class="cit">Brief Linh 30 phút: XLeader 2.0 + Khai vấn + X-Mentor Standard</div><div class="cid">18/4</div></div>
+    <div class="ci"><div class="cin">⑦ REVIEW</div><div class="cit">Review pipeline Sales 20 phút/tuần — thứ Hai cùng Yến</div><div class="cid">Hàng tuần T4–6</div></div>
+    <div class="ci"><div class="cin">⑧ PHÁP NHÂN</div><div class="cit">Ký phê duyệt TNHH 1 thành viên + P&L tháng 4</div><div class="cid">30/4</div></div>
+  </div>
+</div>
+
+<!-- TABLE -->
+<div class="sec-title">Công việc ưu tiên Q2/2026 — Toàn bộ hệ thống</div>
+<table>
+  <thead><tr>
+    <th style="width:28px">#</th><th>Mảng</th><th>Đầu mối</th><th>Công việc ưu tiên</th>
+    <th class="c" style="width:80px">Deadline</th><th class="c" style="width:55px">Tháng</th><th class="c" style="width:70px">Ưu tiên</th>
+  </tr></thead>
+  <tbody>
+    <tr class="sr"><td colspan="7">MẶT TRẬN — X-COMMUNITY (Giỏ hàng tương lai)</td></tr>
+    <tr><td>1</td><td>X-Community</td><td><span class="bx br">THỦY</span></td><td>CEO Talk: chốt format 3 người, lịch 5 buổi quay</td><td class="c"><span class="dh">25/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>2</td><td>X-Community</td><td><span class="bx br">THỦY</span></td><td>Gọi 5–7 CEO alumni xác nhận làm Guest Speaker</td><td class="c"><span class="dh">18/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>3</td><td>X-Community</td><td>Hương + Trung</td><td>2 sự kiện AI: format, speaker, logistics confirmed</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>4</td><td>X-Community</td><td>Hương</td><td>Company Tour 1 lần/tháng từ tháng 5</td><td class="c"><span class="dn">15/5</span></td><td class="c">T5</td><td class="c"><span class="bx bm">Trung bình</span></td></tr>
+    <tr><td>5</td><td>X-Community</td><td>Trung (Media)</td><td>5 buổi CEO Talk: quay xong trong tháng 5</td><td class="c"><span class="dn">31/5</span></td><td class="c">T5</td><td class="c"><span class="bx br">Cao</span></td></tr>
+
+    <tr class="sr sr-r"><td colspan="7">HẬU PHƯƠNG — X-LEARNING (Khung thành · Mục tiêu 10 tỷ Q2)</td></tr>
+    <tr><td>6</td><td>X-Learning</td><td><span class="bx bd">Yến (COO)</span></td><td>Fill đủ 4 lớp tháng 4 — sĩ số từng lớp đạt mục tiêu</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>7</td><td>X-Learning</td><td><span class="bx bd">Yến (COO)</span></td><td>Fill đủ 5 lớp T5 + 4 lớp T6 → tổng 10 tỷ Q2</td><td class="c"><span class="dn">30/6</span></td><td class="c">T5–6</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>8</td><td>X-Learning</td><td><span class="bx br">THỦY</span></td><td>Chốt Giỏ hàng: 3 gói SP + giá + combo + narrative X-Mentor</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>9</td><td>X-Learning</td><td>Yến + Thảo</td><td>DOMINO: kịch bản mời học tiếp + team học + referral</td><td class="c"><span class="dh">18/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>10</td><td>X-Learning</td><td><span class="bx br">THỦY</span></td><td>Close trực tiếp 3–5 deal Gói CEO ~650 triệu/deal</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>11</td><td>X-Learning</td><td><span class="bx bd">Yến (COO)</span></td><td>Pipeline review Sales 30 phút/tuần — thứ Hai</td><td class="c"><span class="dn">Hàng tuần</span></td><td class="c">T4–6</td><td class="c"><span class="bx br">Cao</span></td></tr>
+
+    <tr class="sr"><td colspan="7">TRỤ CỘT 1 — CHÍNH SÁCH NHÂN VIÊN & MÔI TRƯỜNG (Vân · Ưu tiên số 1)</td></tr>
+    <tr><td>12</td><td>Trụ 1</td><td><span class="bx br">Vân (HRM)</span></td><td>Ban hành: bảng lương Gross/Net, tháng 13, quỹ thưởng 20% LN</td><td class="c"><span class="ds">29/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>13</td><td>Trụ 1</td><td><span class="bx br">Vân (HRM)</span></td><td>Ban hành: Phúc lợi toàn team</td><td class="c"><span class="ds">29/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>14</td><td>Trụ 1</td><td><span class="bx br">Vân (HRM)</span></td><td>Build team Growth khỏe: tuyển dụng + onboarding Growth team</td><td class="c"><span class="dn">30/5</span></td><td class="c">T4–5</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>15</td><td>Trụ 1</td><td><span class="bx br">Vân (HRM)</span></td><td>Build team XMedia cho X-Community: tuyển dụng + cơ cấu team</td><td class="c"><span class="dn">30/5</span></td><td class="c">T5</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>16</td><td>Trụ 1</td><td>Vân + Linh</td><td>Mini Learning 30 phút/ngày 12h — kỹ năng M365 + công cụ</td><td class="c"><span class="dn">Từ 15/4</span></td><td class="c">T4–6</td><td class="c"><span class="bx bm">Trung bình</span></td></tr>
+
+    <tr class="sr"><td colspan="7">TRỤ CỘT 2 — TÀI CHÍNH & CHI PHÍ (c Hoà · Ưu tiên 2)</td></tr>
+    <tr><td>17</td><td>Trụ 2</td><td><span class="bx bd">Hoà (CFO)</span></td><td>P&L tháng 4 hoàn chỉnh — đầu vào cho mọi quyết định chi</td><td class="c"><span class="dh">15/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>18</td><td>Trụ 2</td><td><span class="bx bd">Hoà (CFO)</span></td><td>Chốt rate chuyên gia: 25/30/40 triệu/ngày → Sales quote Gói CEO</td><td class="c"><span class="dh">15/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>19</td><td>Trụ 2</td><td><span class="bx bd">Hoà (CFO)</span></td><td>Thành lập TNHH 1 thành viên — tối ưu thuế TNCN 5%</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4</td><td class="c"><span class="bx bm">Trung bình</span></td></tr>
+    <tr><td>20</td><td>Trụ 2</td><td><span class="bx bd">Hoà (CFO)</span></td><td>MISA thiết lập xong — vận hành từ tháng 5</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4</td><td class="c"><span class="bx bm">Trung bình</span></td></tr>
+    <tr><td>21</td><td>Trụ 2</td><td><span class="bx bd">Hoà (CFO)</span></td><td>Báo cáo P&L định kỳ hàng tháng cho BOD</td><td class="c"><span class="dn">Hàng tháng</span></td><td class="c">T4–6</td><td class="c"><span class="bx bm">Trung bình</span></td></tr>
+
+    <tr class="sr"><td colspan="7">TRỤ CỘT 3 — CHĂM SÓC NĂNG LƯỢNG (c Linh · Ưu tiên 3)</td></tr>
+    <tr><td>22</td><td>Trụ 3</td><td><span class="bx bd">Linh (CHO)</span></td><td>Chiến dịch XLeader 2.0 — 30 ngày: lịch nội dung + sản xuất</td><td class="c"><span class="dh">15/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>23</td><td>Trụ 3</td><td><span class="bx bd">Linh (CHO)</span></td><td>X-Mentor Standard đóng gói hoàn chỉnh → Growth bán được ngay</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>24</td><td>Trụ 3</td><td><span class="bx bd">Linh (CHO)</span></td><td>Khai vấn nội tâm: format buổi + lịch T5 cho CEO alumni</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4–5</td><td class="c"><span class="bx bm">Trung bình</span></td></tr>
+
+    <tr class="sr sr-g"><td colspan="7">TRỤ CỘT 4 — TOOLS · QUY TRÌNH · CÔNG THỨC THÀNH CÔNG · GIỎ HÀNG (Thủy · Ưu tiên 4)</td></tr>
+    <tr><td>25</td><td>Trụ 4</td><td><span class="bx br">THỦY</span></td><td>Kickoff CRM thứ 7: chốt yêu cầu nghiệp vụ → Tuấn Anh triển khai</td><td class="c"><span class="dh">Thứ 7/T4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>26</td><td>Trụ 4</td><td>Tuấn Anh (Tech)</td><td>CRM chạy thử với tệp MTCV — Sales nhập lead từ tuần 3/4</td><td class="c"><span class="ds">30/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>27</td><td>Trụ 4</td><td><span class="bx br">THỦY</span> + Yến</td><td>Chính sách Hoa hồng (các X): lũy tiến 600M / 750M / 900M / 2 tỷ</td><td class="c"><span class="dh">15/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>28</td><td>Trụ 4</td><td>Yến + Thảo</td><td>Kịch bản Sales chuẩn 5 bước + 3 case study CEO kết quả thật</td><td class="c"><span class="dh">18/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>29</td><td>Trụ 4</td><td>COO (Yến)</td><td>M365 enforcement: toàn team dùng Planner/SharePoint/Loop</td><td class="c"><span class="dn">Từ 14/4</span></td><td class="c">T4</td><td class="c"><span class="bx br">Cao</span></td></tr>
+    <tr><td>30</td><td>Trụ 4</td><td>Thủy (Tech)</td><td>SharePoint chuẩn cấu trúc + AI Tools tích hợp vận hành</td><td class="c"><span class="dn">30/5</span></td><td class="c">T5</td><td class="c"><span class="bx bm">Trung bình</span></td></tr>
+  </tbody>
+</table>
+
+<footer>XLeader Academy &nbsp;|&nbsp; xleaders.vn &nbsp;|&nbsp; Tài liệu nội bộ BOD &nbsp;|&nbsp; Q2/2026</footer>
+</div>
+</body>
+</html>
